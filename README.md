@@ -56,6 +56,8 @@ Cab-booking app, built for iOS and Android.
 ## Projects
 <div align="center">
 ### 📍 Linkly
+</div>
+<div align="center">
 <img src="assets/mockups/linkly.jpeg" width="620" height="400" alt="Linkly wireframe mockup" />
 </div>
 
@@ -67,6 +69,8 @@ Location-based social app that lets users discover and connect with nearby peopl
 
 <div align="center">
 ### 📍 Linkly Web Admin
+</div>
+<div align="center">
 <img src="assets/mockups/Linklyweb.jpeg" width="620" height="400" alt="Linkly wireframe mockup" />
 </div>
 
@@ -79,6 +83,8 @@ Location-based social app that lets users discover and connect with nearby peopl
 ---
 <div align="center">
 ### 🚕 Travell
+</div>
+<div align="center">
 <img src="assets/mockups/travell.jpeg" width="620" height="400"  alt="Travell wireframe mockup" />
 </div>
 
@@ -89,6 +95,8 @@ Cab-booking app with live driver location and real-time ride updates. My focus h
 ---
 <div align="center">
 ### 🚕 Travell
+</div>
+<div align="center">
 <img src="assets/mockups/Traveladmin.jpeg" width="620" height="400"  alt="Travell wireframe mockup" />
 </div>
 
@@ -100,7 +108,8 @@ Cab-booking app with live driver location and real-time ride updates. My focus h
 
 ---
 <div align="center">
-### 🏋️ FitMart
+### 🏋️ FitMart</div>
+<div align="center">
 <img src="assets/mockups/fitmart.jpeg" width="620" height="400"  alt="FitMart wireframe mockup" />
 </div>
 
@@ -111,6 +120,8 @@ E-commerce app for gym equipment and accessories, built as my university final y
 ---
 <div align="center">
 ### 🛍️ Kanooz
+</div>
+<div align="center">
 <img src="assets/mockups/kanooz.jpeg" width="620" height="400"  alt="Kanooz wireframe mockup" />
 </div>
 
@@ -121,6 +132,8 @@ Shopify-integrated storefront, built to learn how Shopify's API works from the m
 ---
 <div align="center">
 ### 🚗 Auto Car Parts
+</div>
+<div align="center">
 <img src="assets/mockups/autocarparts.jpeg" width="620" height="400"  alt="Auto Car Parts wireframe mockup" />
 </div>
 
