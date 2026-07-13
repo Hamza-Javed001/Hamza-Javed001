@@ -54,9 +54,10 @@ Cab-booking app, built for iOS and Android.
 ---
 
 ## Projects
-
+<div align="center">
 ### 📍 Linkly
-<img src="assets/mockups/linkly.png" width="220" alt="Linkly wireframe mockup" />
+<img src="assets/mockups/linkly.jpeg" width="620" height="400" alt="Linkly wireframe mockup" />
+</div>
 
 Location-based social app that lets users discover and connect with nearby people in real time using live maps and proximity indicators, synced through Firebase.
 
@@ -64,35 +65,64 @@ Location-based social app that lets users discover and connect with nearby peopl
 
 ---
 
+<div align="center">
+### 📍 Linkly Web Admin
+<img src="assets/mockups/Linklyweb.jpeg" width="620" height="400" alt="Linkly wireframe mockup" />
+</div>
+
+- Built a Flutter Web admin panel for Linkly to manage user accounts and moderate content and events created on the platform
+- Implemented an analytics dashboard to track user engagement and activity trends across the app
+- Extended the existing Flutter/Firebase architecture from the mobile app to Flutter Web, keeping data models and logic consistent across platforms
+
+**Stack:** Flutter · Dart · Provider · Firebase · Google Maps/Geolocation
+
+---
+<div align="center">
 ### 🚕 Travell
-<img src="assets/mockups/travell.png" width="220" alt="Travell wireframe mockup" />
+<img src="assets/mockups/travell.jpeg" width="620" height="400"  alt="Travell wireframe mockup" />
+</div>
 
 Cab-booking app with live driver location and real-time ride updates. My focus here was widget and REST API integration testing, plus bug fixes across the booking and payment flow.
 
-**Stack:** Flutter · Dart · Firebase · REST APIs
+**Stack:** Flutter · Dart · Firebase · Cloud Funtion · Google Maps/GeoLocation
 
 ---
+<div align="center">
+### 🚕 Travell
+<img src="assets/mockups/Traveladmin.jpeg" width="620" height="400"  alt="Travell wireframe mockup" />
+</div>
 
+- Built a Flutter Web admin panel for Travell to manage driver and rider accounts and     monitor booking activity in real time
+- Implemented an analytics dashboard covering rides, bookings, and revenue to give the business visibility into platform performance
+- Used the same Flutter/Firebase foundation as the mobile app, allowing shared logic and faster development across web and mobile
+
+**Stack:** Flutter · Dart · Firebase · Cloud Function · Google Maps/GeoLocation
+
+---
+<div align="center">
 ### 🏋️ FitMart
-<img src="assets/mockups/fitmart.png" width="220" alt="FitMart wireframe mockup" />
+<img src="assets/mockups/fitmart.jpeg" width="620" height="400"  alt="FitMart wireframe mockup" />
+</div>
 
 E-commerce app for gym equipment and accessories, built as my university final year project. Full shopping flow — product catalog, cart, and checkout — structured with MVVM and clean architecture.
 
 **Stack:** Flutter · Dart · Provider · Firebase · MVVM · Clean Architecture
 
 ---
-
+<div align="center">
 ### 🛍️ Kanooz
-<img src="assets/mockups/kanooz.png" width="220" alt="Kanooz wireframe mockup" />
+<img src="assets/mockups/kanooz.jpeg" width="620" height="400"  alt="Kanooz wireframe mockup" />
+</div>
 
 Shopify-integrated storefront, built to learn how Shopify's API works from the mobile side. Pulls live product, inventory, and order data, with Provider handling cart/catalog state in real time.
 
 **Stack:** Flutter · Dart · Provider · REST APIs · Shopify API
 
 ---
-
+<div align="center">
 ### 🚗 Auto Car Parts
-<img src="assets/mockups/autocarparts.png" width="220" alt="Auto Car Parts wireframe mockup" />
+<img src="assets/mockups/autocarparts.jpeg" width="620" height="400"  alt="Auto Car Parts wireframe mockup" />
+</div>
 
 Online store for car parts — product browsing, search, and cart, backed by Firebase and Cloud Firestore. Built to practice clean architecture and MVVM on a second full build.
 
